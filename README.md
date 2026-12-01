@@ -279,6 +279,3 @@ The project highlights how Data Analysis and Machine Learning can support salary
 - Study employee headcount trends across agencies and job classifications.
 - Deploy the selected model through a web application or API.
 
-**Project ID:** PRCP-1024  
-**Domain:** Data Analysis and Machine Learning  
-**Problem Type:** Regression
